@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "first-principles",
+      "title": "First Principles",
+      "category": "reasoning",
+      "description": "Rebuild a problem from constraints and facts instead of inherited assumptions.",
+      "when": "When conventions may hide a cheaper or simpler solution.",
+      "path": "models/reasoning/first-principles.md"
+    },
+    {
+      "id": "inversion",
+      "title": "Inversion",
+      "category": "reasoning",
+      "description": "Work backward from failure to discover what must be prevented.",
+      "when": "When a plan seems plausible but has hidden failure paths.",
+      "path": "models/reasoning/inversion.md"
+    },
+    {
+      "id": "second-order-thinking",
+      "title": "Second-Order Thinking",
+      "category": "reasoning",
+      "description": "Evaluate consequences beyond the immediate result.",
+      "when": "When a change alters incentives, workloads, or system behavior over time.",
+      "path": "models/reasoning/second-order-thinking.md"
+    },
+    {
+      "id": "analogical-reasoning",
+      "title": "Analogical Reasoning",
+      "category": "reasoning",
+      "description": "Transfer a causal pattern from a different domain, not just its surface features.",
+      "when": "When familiar solutions fail or an unfamiliar market needs exploration.",
+      "path": "models/reasoning/analogical-reasoning.md"
+    },
+    {
+      "id": "falsification",
+      "title": "Falsification",
+      "category": "reasoning",
+      "description": "Try to disprove a hypothesis instead of collecting only supporting evidence.",
+      "when": "When evaluating a promising claim or opportunity.",
+      "path": "models/reasoning/falsification.md"
+    },
+    {
+      "id": "opportunity-cost",
+      "title": "Opportunity Cost",
+      "category": "decision-making",
+      "description": "Compare a choice against the most valuable alternative forgone.",
+      "when": "When choosing between projects, investments of time, or features.",
+      "path": "models/decision-making/opportunity-cost.md"
+    },
+    {
+      "id": "expected-value",
+      "title": "Expected Value",
+      "category": "decision-making",
+      "description": "Weight the outcomes of an uncertain decision by their probabilities.",
+      "when": "When alternatives have uncertain payoffs and repeated or comparable risks.",
+      "path": "models/decision-making/expected-value.md"
+    },
+    {
+      "id": "bayesian-updating",
+      "title": "Bayesian Updating",
+      "category": "decision-making",
+      "description": "Adjust confidence when new evidence is more or less likely under a hypothesis.",
+      "when": "When evaluating uncertain claims with a meaningful prior.",
+      "path": "models/decision-making/bayesian-updating.md"
+    },
+    {
+      "id": "value-of-information",
+      "title": "Value of Information",
+      "category": "decision-making",
+      "description": "Choose evidence by how much it can improve a decision relative to collection cost.",
+      "when": "When research could continue indefinitely or uncertainty blocks action.",
+      "path": "models/decision-making/value-of-information.md"
+    },
+    {
+      "id": "transaction-costs",
+      "title": "Transaction Costs",
+      "category": "economics",
+      "description": "Look beyond the price of a transaction to the costs of arranging, verifying and enforcing it.",
+      "when": "When repeated coordination or integration work creates friction.",
+      "path": "models/economics/transaction-costs.md"
+    },
+    {
+      "id": "information-asymmetry",
+      "title": "Information Asymmetry",
+      "category": "economics",
+      "description": "Look for situations where one participant knows materially more than another.",
+      "when": "When uncertainty about quality or risk makes exchange inefficient.",
+      "path": "models/economics/information-asymmetry.md"
+    },
+    {
+      "id": "externalities",
+      "title": "Externalities",
+      "category": "economics",
+      "description": "Identify costs or benefits that a decision imposes on people outside the transaction.",
+      "when": "When the actor making a decision does not bear all its consequences.",
+      "path": "models/economics/externalities.md"
+    },
+    {
+      "id": "incentive-alignment",
+      "title": "Incentive Alignment",
+      "category": "economics",
+      "description": "Design a situation so an actor pursuing their own interest also supports the desired outcome.",
+      "when": "When participants' goals differ or a system relies on cooperation.",
+      "path": "models/economics/incentive-alignment.md"
+    },
+    {
+      "id": "theory-of-constraints",
+      "title": "Theory of Constraints",
+      "category": "systems",
+      "description": "Improve the bottleneck that limits throughput of the whole system.",
+      "when": "When improving individual components does not improve the outcome.",
+      "path": "models/systems/theory-of-constraints.md"
+    },
+    {
+      "id": "feedback-loops",
+      "title": "Feedback Loops",
+      "category": "systems",
+      "description": "Explain how outputs feed back into a system's future behavior.",
+      "when": "When growth, decline, oscillation or recurring issues are self-reinforcing.",
+      "path": "models/systems/feedback-loops.md"
+    },
+    {
+      "id": "pareto-principle",
+      "title": "Pareto Principle",
+      "category": "systems",
+      "description": "Look for a small subset of causes responsible for a disproportionately large share of outcomes.",
+      "when": "When resources are limited and causes have uneven impact.",
+      "path": "models/systems/pareto-principle.md"
+    },
+    {
+      "id": "unbundling",
+      "title": "Unbundling",
+      "category": "strategy",
+      "description": "Extract a valuable capability from a larger system when separate use creates enough additional value.",
+      "when": "When a product contains functionality others repeatedly need without the rest of its stack.",
+      "path": "models/strategy/unbundling.md"
+    },
+    {
+      "id": "jobs-to-be-done",
+      "title": "Jobs to Be Done",
+      "category": "strategy",
+      "description": "Understand the progress users seek, rather than assuming demand for a feature.",
+      "when": "When designing products or researching adoption.",
+      "path": "models/strategy/jobs-to-be-done.md"
+    },
+    {
+      "id": "comparative-advantage",
+      "title": "Comparative Advantage",
+      "category": "strategy",
+      "description": "Specialize in work with lower relative opportunity cost, not simply work you perform best in absolute terms.",
+      "when": "When deciding how to divide work among people, teams or agents.",
+      "path": "models/strategy/comparative-advantage.md"
+    }
+  ]
+}
