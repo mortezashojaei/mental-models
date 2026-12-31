@@ -2,12 +2,68 @@
   "version": 1,
   "models": [
     {
+      "id": "abductive-reasoning",
+      "title": "Abductive Reasoning",
+      "category": "reasoning",
+      "description": "Generate competing explanations for a surprising observation.",
+      "when": "Several causes fit a symptom.",
+      "path": "models/reasoning/abductive-reasoning.md"
+    },
+    {
+      "id": "analogical-reasoning",
+      "title": "Analogical Reasoning",
+      "category": "reasoning",
+      "description": "Transfer a causal pattern from a different domain, not just its surface features.",
+      "when": "When familiar solutions fail or an unfamiliar market needs exploration.",
+      "path": "models/reasoning/analogical-reasoning.md"
+    },
+    {
+      "id": "causal-diagrams",
+      "title": "Causal Diagrams",
+      "category": "reasoning",
+      "description": "Map assumed causal paths before choosing what to control for.",
+      "when": "Variables may share a cause or mediate an effect.",
+      "path": "models/reasoning/causal-diagrams.md"
+    },
+    {
+      "id": "counterfactual-reasoning",
+      "title": "Counterfactual Reasoning",
+      "category": "reasoning",
+      "description": "Estimate what would have happened without an intervention.",
+      "when": "A before-and-after comparison looks convincing.",
+      "path": "models/reasoning/counterfactual-reasoning.md"
+    },
+    {
+      "id": "deductive-reasoning",
+      "title": "Deductive Reasoning",
+      "category": "reasoning",
+      "description": "Derive what must follow if the stated premises hold.",
+      "when": "A guarantee depends on a chain of rules.",
+      "path": "models/reasoning/deductive-reasoning.md"
+    },
+    {
+      "id": "falsification",
+      "title": "Falsification",
+      "category": "reasoning",
+      "description": "Try to disprove a hypothesis instead of collecting only supporting evidence.",
+      "when": "When evaluating a promising claim or opportunity.",
+      "path": "models/reasoning/falsification.md"
+    },
+    {
       "id": "first-principles",
       "title": "First Principles",
       "category": "reasoning",
       "description": "Rebuild a problem from constraints and facts instead of inherited assumptions.",
       "when": "When conventions may hide a cheaper or simpler solution.",
       "path": "models/reasoning/first-principles.md"
+    },
+    {
+      "id": "inductive-reasoning",
+      "title": "Inductive Reasoning",
+      "category": "reasoning",
+      "description": "Generalize cautiously from sampled observations to a wider population.",
+      "when": "A pattern might extend beyond the cases inspected.",
+      "path": "models/reasoning/inductive-reasoning.md"
     },
     {
       "id": "inversion",
@@ -26,28 +82,20 @@
       "path": "models/reasoning/second-order-thinking.md"
     },
     {
-      "id": "analogical-reasoning",
-      "title": "Analogical Reasoning",
-      "category": "reasoning",
-      "description": "Transfer a causal pattern from a different domain, not just its surface features.",
-      "when": "When familiar solutions fail or an unfamiliar market needs exploration.",
-      "path": "models/reasoning/analogical-reasoning.md"
-    },
-    {
-      "id": "falsification",
-      "title": "Falsification",
-      "category": "reasoning",
-      "description": "Try to disprove a hypothesis instead of collecting only supporting evidence.",
-      "when": "When evaluating a promising claim or opportunity.",
-      "path": "models/reasoning/falsification.md"
-    },
-    {
-      "id": "opportunity-cost",
-      "title": "Opportunity Cost",
+      "id": "bayesian-updating",
+      "title": "Bayesian Updating",
       "category": "decision-making",
-      "description": "Compare a choice against the most valuable alternative forgone.",
-      "when": "When choosing between projects, investments of time, or features.",
-      "path": "models/decision-making/opportunity-cost.md"
+      "description": "Adjust confidence when new evidence is more or less likely under a hypothesis.",
+      "when": "When evaluating uncertain claims with a meaningful prior.",
+      "path": "models/decision-making/bayesian-updating.md"
+    },
+    {
+      "id": "expected-utility",
+      "title": "Expected Utility",
+      "category": "decision-making",
+      "description": "People can value the same payoff differently depending on resources and risk tolerance.",
+      "when": "Options with similar average payoffs have different downside exposure.",
+      "path": "models/decision-making/expected-utility.md"
     },
     {
       "id": "expected-value",
@@ -58,12 +106,68 @@
       "path": "models/decision-making/expected-value.md"
     },
     {
-      "id": "bayesian-updating",
-      "title": "Bayesian Updating",
+      "id": "fat-tailed-distributions",
+      "title": "Fat-Tailed Distributions",
       "category": "decision-making",
-      "description": "Adjust confidence when new evidence is more or less likely under a hypothesis.",
-      "when": "When evaluating uncertain claims with a meaningful prior.",
-      "path": "models/decision-making/bayesian-updating.md"
+      "description": "Rare extremes can contribute disproportionately to aggregate outcomes.",
+      "when": "A few large events dominate historical losses.",
+      "path": "models/decision-making/fat-tailed-distributions.md"
+    },
+    {
+      "id": "minimax-regret",
+      "title": "Minimax Regret",
+      "category": "decision-making",
+      "description": "Choose the option whose worst shortfall from the best available choice is smallest.",
+      "when": "Scenarios are credible but probabilities are hard to defend.",
+      "path": "models/decision-making/minimax-regret.md"
+    },
+    {
+      "id": "opportunity-cost",
+      "title": "Opportunity Cost",
+      "category": "decision-making",
+      "description": "Compare a choice against the most valuable alternative forgone.",
+      "when": "When choosing between projects, investments of time, or features.",
+      "path": "models/decision-making/opportunity-cost.md"
+    },
+    {
+      "id": "power-laws",
+      "title": "Power Laws",
+      "category": "decision-making",
+      "description": "Some quantities follow a scaling relation where a fixed size ratio implies a fixed frequency ratio.",
+      "when": "You suspect a specific pattern across several orders of magnitude.",
+      "path": "models/decision-making/power-laws.md"
+    },
+    {
+      "id": "real-options",
+      "title": "Real Options",
+      "category": "decision-making",
+      "description": "A staged commitment can preserve the right to expand after learning.",
+      "when": "Investment is hard to reverse and new evidence is coming.",
+      "path": "models/decision-making/real-options.md"
+    },
+    {
+      "id": "reference-class-forecasting",
+      "title": "Reference Class Forecasting",
+      "category": "decision-making",
+      "description": "Start a forecast with outcomes from comparable past cases.",
+      "when": "An inside estimate relies on an optimistic plan.",
+      "path": "models/decision-making/reference-class-forecasting.md"
+    },
+    {
+      "id": "sensitivity-analysis",
+      "title": "Sensitivity Analysis",
+      "category": "decision-making",
+      "description": "Vary uncertain inputs to see which ones change the decision.",
+      "when": "An estimate depends on fragile assumptions.",
+      "path": "models/decision-making/sensitivity-analysis.md"
+    },
+    {
+      "id": "signal-detection-theory",
+      "title": "Signal Detection Theory",
+      "category": "decision-making",
+      "description": "A decision threshold trades missed events against false alarms.",
+      "when": "A classifier or alert system creates costly errors.",
+      "path": "models/decision-making/signal-detection-theory.md"
     },
     {
       "id": "value-of-information",
@@ -74,20 +178,44 @@
       "path": "models/decision-making/value-of-information.md"
     },
     {
-      "id": "transaction-costs",
-      "title": "Transaction Costs",
+      "id": "adverse-selection",
+      "title": "Adverse Selection",
       "category": "economics",
-      "description": "Look beyond the price of a transaction to the costs of arranging, verifying and enforcing it.",
-      "when": "When repeated coordination or integration work creates friction.",
-      "path": "models/economics/transaction-costs.md"
+      "description": "Hidden differences before an agreement can change who chooses to participate.",
+      "when": "A uniform offer attracts a skewed customer mix.",
+      "path": "models/economics/adverse-selection.md"
     },
     {
-      "id": "information-asymmetry",
-      "title": "Information Asymmetry",
+      "id": "arbitrage",
+      "title": "Arbitrage",
       "category": "economics",
-      "description": "Look for situations where one participant knows materially more than another.",
-      "when": "When uncertainty about quality or risk makes exchange inefficient.",
-      "path": "models/economics/information-asymmetry.md"
+      "description": "Equivalent claims can carry different prices across venues.",
+      "when": "Two quotes appear to offer a spread.",
+      "path": "models/economics/arbitrage.md"
+    },
+    {
+      "id": "diminishing-marginal-returns",
+      "title": "Diminishing Marginal Returns",
+      "category": "economics",
+      "description": "Adding more of one input can produce progressively smaller output gains while other inputs stay fixed.",
+      "when": "A repeated investment delivers less each time.",
+      "path": "models/economics/diminishing-marginal-returns.md"
+    },
+    {
+      "id": "economies-of-scale",
+      "title": "Economies of Scale",
+      "category": "economics",
+      "description": "Average cost falls as production expands over a relevant range.",
+      "when": "Fixed costs dominate unit economics.",
+      "path": "models/economics/economies-of-scale.md"
+    },
+    {
+      "id": "economies-of-scope",
+      "title": "Economies of Scope",
+      "category": "economics",
+      "description": "Sharing resources across different products can reduce their combined cost.",
+      "when": "Adjacent products need similar inputs.",
+      "path": "models/economics/economies-of-scope.md"
     },
     {
       "id": "externalities",
@@ -106,12 +234,148 @@
       "path": "models/economics/incentive-alignment.md"
     },
     {
-      "id": "theory-of-constraints",
-      "title": "Theory of Constraints",
+      "id": "information-asymmetry",
+      "title": "Information Asymmetry",
+      "category": "economics",
+      "description": "Look for situations where one participant knows materially more than another.",
+      "when": "When uncertainty about quality or risk makes exchange inefficient.",
+      "path": "models/economics/information-asymmetry.md"
+    },
+    {
+      "id": "marginal-analysis",
+      "title": "Marginal Analysis",
+      "category": "economics",
+      "description": "Judge the next unit by its incremental benefit and cost.",
+      "when": "You must decide how far to expand.",
+      "path": "models/economics/marginal-analysis.md"
+    },
+    {
+      "id": "moral-hazard",
+      "title": "Moral Hazard",
+      "category": "economics",
+      "description": "Shifting the consequences of an action can change behavior after agreement.",
+      "when": "One party bears costs another controls.",
+      "path": "models/economics/moral-hazard.md"
+    },
+    {
+      "id": "network-effects",
+      "title": "Network Effects",
+      "category": "economics",
+      "description": "Participation changes the value other participants receive.",
+      "when": "A product becomes more useful as a relevant group grows.",
+      "path": "models/economics/network-effects.md"
+    },
+    {
+      "id": "price-elasticity-of-demand",
+      "title": "Price Elasticity of Demand",
+      "category": "economics",
+      "description": "Measure how strongly quantity demanded responds to price.",
+      "when": "A price change may alter usage.",
+      "path": "models/economics/price-elasticity-of-demand.md"
+    },
+    {
+      "id": "principal-agent-problem",
+      "title": "Principal-Agent Problem",
+      "category": "economics",
+      "description": "Delegation creates a gap when the delegate has different goals and hard-to-observe actions.",
+      "when": "A proxy for performance shapes a contractor’s work.",
+      "path": "models/economics/principal-agent-problem.md"
+    },
+    {
+      "id": "switching-costs",
+      "title": "Switching Costs",
+      "category": "economics",
+      "description": "A better alternative may remain unattractive because migration consumes resources.",
+      "when": "Users praise an alternative but stay put.",
+      "path": "models/economics/switching-costs.md"
+    },
+    {
+      "id": "transaction-costs",
+      "title": "Transaction Costs",
+      "category": "economics",
+      "description": "Look beyond the price of a transaction to the costs of arranging, verifying and enforcing it.",
+      "when": "When repeated coordination or integration work creates friction.",
+      "path": "models/economics/transaction-costs.md"
+    },
+    {
+      "id": "backward-induction",
+      "title": "Backward Induction",
+      "category": "game-theory",
+      "description": "Solve a finite sequence of choices from the final decision backward.",
+      "when": "Later responses determine whether an earlier move works.",
+      "path": "models/game-theory/backward-induction.md"
+    },
+    {
+      "id": "coordination-games",
+      "title": "Coordination Games",
+      "category": "game-theory",
+      "description": "Matching others can matter more than the specific convention chosen.",
+      "when": "Compatible options stall because nobody wants to move first.",
+      "path": "models/game-theory/coordination-games.md"
+    },
+    {
+      "id": "credible-commitment",
+      "title": "Credible Commitment",
+      "category": "game-theory",
+      "description": "A promise gains force when future incentives or feasible actions change.",
+      "when": "A counterparty expects a later reversal.",
+      "path": "models/game-theory/credible-commitment.md"
+    },
+    {
+      "id": "nash-equilibrium",
+      "title": "Nash Equilibrium",
+      "category": "game-theory",
+      "description": "A strategy profile is stable if nobody gains by changing alone.",
+      "when": "Each actor’s best choice depends on others.",
+      "path": "models/game-theory/nash-equilibrium.md"
+    },
+    {
+      "id": "prisoners-dilemma",
+      "title": "Prisoner’s Dilemma",
+      "category": "game-theory",
+      "description": "Individually dominant choices can leave both players worse off.",
+      "when": "Cooperation helps both but each can gain by defecting.",
+      "path": "models/game-theory/prisoners-dilemma.md"
+    },
+    {
+      "id": "public-goods-game",
+      "title": "Public Goods Game",
+      "category": "game-theory",
+      "description": "People may underfund a shared benefit when they cannot capture their full contribution.",
+      "when": "Many beneficiaries expect someone else to pay.",
+      "path": "models/game-theory/public-goods-game.md"
+    },
+    {
+      "id": "repeated-games",
+      "title": "Repeated Games",
+      "category": "game-theory",
+      "description": "Future interactions can make cooperation worthwhile today.",
+      "when": "Participants meet again and can observe past behavior.",
+      "path": "models/game-theory/repeated-games.md"
+    },
+    {
+      "id": "signaling",
+      "title": "Signaling",
+      "category": "game-theory",
+      "description": "An observable action can reveal private information when imitation is harder for some types.",
+      "when": "Quality claims sound identical.",
+      "path": "models/game-theory/signaling.md"
+    },
+    {
+      "id": "amdahls-law",
+      "title": "Amdahl’s Law",
       "category": "systems",
-      "description": "Improve the bottleneck that limits throughput of the whole system.",
-      "when": "When improving individual components does not improve the outcome.",
-      "path": "models/systems/theory-of-constraints.md"
+      "description": "The unchanged share of a fixed workload limits total speedup.",
+      "when": "A component benchmark promises a dramatic gain.",
+      "path": "models/systems/amdahls-law.md"
+    },
+    {
+      "id": "delays-and-overshoot",
+      "title": "Delays and Overshoot",
+      "category": "systems",
+      "description": "Acting again before prior changes take effect can push a system past its target.",
+      "when": "Control actions oscillate between extremes.",
+      "path": "models/systems/delays-and-overshoot.md"
     },
     {
       "id": "feedback-loops",
@@ -122,6 +386,22 @@
       "path": "models/systems/feedback-loops.md"
     },
     {
+      "id": "leverage-points",
+      "title": "Leverage Points",
+      "category": "systems",
+      "description": "Changing a rule or information path can shift system behavior broadly.",
+      "when": "Repeated local fixes leave the same pattern intact.",
+      "path": "models/systems/leverage-points.md"
+    },
+    {
+      "id": "littles-law",
+      "title": "Little’s Law",
+      "category": "systems",
+      "description": "In a stable system, average work in progress equals throughput times average time in the system.",
+      "when": "You need a consistency check on queue metrics.",
+      "path": "models/systems/littles-law.md"
+    },
+    {
       "id": "pareto-principle",
       "title": "Pareto Principle",
       "category": "systems",
@@ -130,12 +410,84 @@
       "path": "models/systems/pareto-principle.md"
     },
     {
-      "id": "unbundling",
-      "title": "Unbundling",
+      "id": "path-dependence",
+      "title": "Path Dependence",
+      "category": "systems",
+      "description": "Earlier choices can reinforce themselves and narrow later options.",
+      "when": "A convention persists after its original advantage disappears.",
+      "path": "models/systems/path-dependence.md"
+    },
+    {
+      "id": "redundancy",
+      "title": "Redundancy",
+      "category": "systems",
+      "description": "Alternative paths preserve function when one component fails.",
+      "when": "A single failure can stop a critical workflow.",
+      "path": "models/systems/redundancy.md"
+    },
+    {
+      "id": "stocks-and-flows",
+      "title": "Stocks and Flows",
+      "category": "systems",
+      "description": "A quantity accumulates through the difference between inflows and outflows.",
+      "when": "A backlog grows despite faster processing.",
+      "path": "models/systems/stocks-and-flows.md"
+    },
+    {
+      "id": "theory-of-constraints",
+      "title": "Theory of Constraints",
+      "category": "systems",
+      "description": "Improve the bottleneck that limits throughput of the whole system.",
+      "when": "When improving individual components does not improve the outcome.",
+      "path": "models/systems/theory-of-constraints.md"
+    },
+    {
+      "id": "comparative-advantage",
+      "title": "Comparative Advantage",
       "category": "strategy",
-      "description": "Extract a valuable capability from a larger system when separate use creates enough additional value.",
-      "when": "When a product contains functionality others repeatedly need without the rest of its stack.",
-      "path": "models/strategy/unbundling.md"
+      "description": "Specialize in work with lower relative opportunity cost, not simply work you perform best in absolute terms.",
+      "when": "When deciding how to divide work among people, teams or agents.",
+      "path": "models/strategy/comparative-advantage.md"
+    },
+    {
+      "id": "complementary-assets",
+      "title": "Complementary Assets",
+      "category": "strategy",
+      "description": "Capturing value from an invention may depend on distribution, support or other assets controlled elsewhere.",
+      "when": "A strong product has weak commercial traction.",
+      "path": "models/strategy/complementary-assets.md"
+    },
+    {
+      "id": "creative-destruction",
+      "title": "Creative Destruction",
+      "category": "strategy",
+      "description": "New production methods can displace existing businesses while creating demand elsewhere.",
+      "when": "Technology changes the cost of a formerly scarce capability.",
+      "path": "models/strategy/creative-destruction.md"
+    },
+    {
+      "id": "disruptive-innovation",
+      "title": "Disruptive Innovation",
+      "category": "strategy",
+      "description": "A simpler offering can gain a foothold among overlooked users and move toward demanding segments.",
+      "when": "Incumbents dismiss a cheaper product as inadequate.",
+      "path": "models/strategy/disruptive-innovation.md"
+    },
+    {
+      "id": "exploration-and-exploitation",
+      "title": "Exploration and Exploitation",
+      "category": "strategy",
+      "description": "Learning about uncertain opportunities competes with improving known ones.",
+      "when": "Short-term delivery consumes all discovery time.",
+      "path": "models/strategy/exploration-and-exploitation.md"
+    },
+    {
+      "id": "five-forces",
+      "title": "Five Forces",
+      "category": "strategy",
+      "description": "Industry structure affects how much value suppliers, buyers and competitors can capture.",
+      "when": "A growing market appears attractive.",
+      "path": "models/strategy/five-forces.md"
     },
     {
       "id": "jobs-to-be-done",
@@ -146,12 +498,188 @@
       "path": "models/strategy/jobs-to-be-done.md"
     },
     {
-      "id": "comparative-advantage",
-      "title": "Comparative Advantage",
+      "id": "resource-based-view",
+      "title": "Resource-Based View",
       "category": "strategy",
-      "description": "Specialize in work with lower relative opportunity cost, not simply work you perform best in absolute terms.",
-      "when": "When deciding how to divide work among people, teams or agents.",
-      "path": "models/strategy/comparative-advantage.md"
+      "description": "A capability can sustain an advantage when it creates value and competitors struggle to reproduce or replace it.",
+      "when": "You need to judge whether an advantage will last.",
+      "path": "models/strategy/resource-based-view.md"
+    },
+    {
+      "id": "unbundling",
+      "title": "Unbundling",
+      "category": "strategy",
+      "description": "Extract a valuable capability from a larger system when separate use creates enough additional value.",
+      "when": "When a product contains functionality others repeatedly need without the rest of its stack.",
+      "path": "models/strategy/unbundling.md"
+    },
+    {
+      "id": "value-chain-analysis",
+      "title": "Value Chain Analysis",
+      "category": "strategy",
+      "description": "Break delivery into activities to locate sources of cost and differentiation.",
+      "when": "A product bundles several operations with unclear economics.",
+      "path": "models/strategy/value-chain-analysis.md"
+    },
+    {
+      "id": "anchoring",
+      "title": "Anchoring",
+      "category": "cognitive-psychology",
+      "description": "An initial number can pull later estimates toward it.",
+      "when": "A visible estimate precedes independent judgment.",
+      "path": "models/cognitive-psychology/anchoring.md"
+    },
+    {
+      "id": "availability-heuristic",
+      "title": "Availability Heuristic",
+      "category": "cognitive-psychology",
+      "description": "Ease of recall can distort perceived frequency.",
+      "when": "A vivid recent event drives prioritization.",
+      "path": "models/cognitive-psychology/availability-heuristic.md"
+    },
+    {
+      "id": "confirmation-bias",
+      "title": "Confirmation Bias",
+      "category": "cognitive-psychology",
+      "description": "Existing beliefs can shape which evidence people seek and accept.",
+      "when": "A research trail contains only supportive examples.",
+      "path": "models/cognitive-psychology/confirmation-bias.md"
+    },
+    {
+      "id": "framing-effect",
+      "title": "Framing Effect",
+      "category": "cognitive-psychology",
+      "description": "Equivalent descriptions of the same outcome can change preferences.",
+      "when": "A decision depends on wording.",
+      "path": "models/cognitive-psychology/framing-effect.md"
+    },
+    {
+      "id": "hindsight-bias",
+      "title": "Hindsight Bias",
+      "category": "cognitive-psychology",
+      "description": "Knowing the outcome can make it seem more predictable than it was.",
+      "when": "A retrospective treats an incident as obvious.",
+      "path": "models/cognitive-psychology/hindsight-bias.md"
+    },
+    {
+      "id": "loss-aversion",
+      "title": "Loss Aversion",
+      "category": "cognitive-psychology",
+      "description": "A loss relative to a reference point can weigh more heavily than a comparable gain.",
+      "when": "People resist a trade despite apparent net benefit.",
+      "path": "models/cognitive-psychology/loss-aversion.md"
+    },
+    {
+      "id": "overconfidence",
+      "title": "Overconfidence",
+      "category": "cognitive-psychology",
+      "description": "Judgments can be more certain than observed accuracy warrants.",
+      "when": "Forecasts sound precise but lack a track record.",
+      "path": "models/cognitive-psychology/overconfidence.md"
+    },
+    {
+      "id": "status-quo-bias",
+      "title": "Status Quo Bias",
+      "category": "cognitive-psychology",
+      "description": "A default can retain support simply because it is already in place.",
+      "when": "Most users keep the preset choice.",
+      "path": "models/cognitive-psychology/status-quo-bias.md"
+    },
+    {
+      "id": "sunk-cost-effect",
+      "title": "Sunk Cost Effect",
+      "category": "cognitive-psychology",
+      "description": "Irrecoverable expenditure can encourage continued spending.",
+      "when": "Past effort is the main reason to continue.",
+      "path": "models/cognitive-psychology/sunk-cost-effect.md"
+    },
+    {
+      "id": "survivorship-bias",
+      "title": "Survivorship Bias",
+      "category": "cognitive-psychology",
+      "description": "Observing only cases that remain visible can distort success estimates.",
+      "when": "Examples come from winners or active projects.",
+      "path": "models/cognitive-psychology/survivorship-bias.md"
+    },
+    {
+      "id": "architectural-innovation",
+      "title": "Architectural Innovation",
+      "category": "innovation",
+      "description": "Rearranging connections between familiar components can create a new capability.",
+      "when": "Components work well individually but handoffs limit results.",
+      "path": "models/innovation/architectural-innovation.md"
+    },
+    {
+      "id": "design-of-experiments",
+      "title": "Design of Experiments",
+      "category": "innovation",
+      "description": "Vary factors systematically to separate their effects and detect interactions.",
+      "when": "Several changes might work only in combination.",
+      "path": "models/innovation/design-of-experiments.md"
+    },
+    {
+      "id": "diffusion-of-innovations",
+      "title": "Diffusion of Innovations",
+      "category": "innovation",
+      "description": "Adoption depends on perceived advantage, fit, complexity, trialability and visibility.",
+      "when": "A useful tool spreads slowly between teams.",
+      "path": "models/innovation/diffusion-of-innovations.md"
+    },
+    {
+      "id": "discovery-driven-planning",
+      "title": "Discovery-Driven Planning",
+      "category": "innovation",
+      "description": "Work backward from a viable outcome to the assumptions a project must satisfy.",
+      "when": "A business case relies on untested forecasts.",
+      "path": "models/innovation/discovery-driven-planning.md"
+    },
+    {
+      "id": "effectuation",
+      "title": "Effectuation",
+      "category": "innovation",
+      "description": "Start with available means and limit the downside while partners help shape the goal.",
+      "when": "Demand is uncertain and resources are constrained.",
+      "path": "models/innovation/effectuation.md"
+    },
+    {
+      "id": "functional-fixedness",
+      "title": "Functional Fixedness",
+      "category": "innovation",
+      "description": "Familiar uses can hide other functions of an existing resource.",
+      "when": "A design seems to require buying a new component.",
+      "path": "models/innovation/functional-fixedness.md"
+    },
+    {
+      "id": "goodharts-law",
+      "title": "Goodhart’s Law",
+      "category": "innovation",
+      "description": "Targeting a proxy can weaken its relationship with the intended outcome.",
+      "when": "A success metric improves while user value stalls.",
+      "path": "models/innovation/goodharts-law.md"
+    },
+    {
+      "id": "lead-users",
+      "title": "Lead Users",
+      "category": "innovation",
+      "description": "People facing an emerging need early may already have built useful solutions.",
+      "when": "Ordinary users cannot describe a future requirement.",
+      "path": "models/innovation/lead-users.md"
+    },
+    {
+      "id": "morphological-analysis",
+      "title": "Morphological Analysis",
+      "category": "innovation",
+      "description": "Generate designs by combining independent dimensions of a problem.",
+      "when": "Ideas cluster around one familiar architecture.",
+      "path": "models/innovation/morphological-analysis.md"
+    },
+    {
+      "id": "revealed-preference",
+      "title": "Revealed Preference",
+      "category": "innovation",
+      "description": "Choices under constraints provide evidence about what people value.",
+      "when": "Survey enthusiasm conflicts with adoption.",
+      "path": "models/innovation/revealed-preference.md"
     }
   ]
 }
