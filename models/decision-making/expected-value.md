@@ -27,11 +27,11 @@ C --> D
 
 ## Example
 
-A proposal could generate high adoption with low probability. Compare its expected benefit and maintenance cost against a smaller reliable contribution.
+A tool has a 25% chance of saving 80 hours and a 75% chance of saving none. Maintenance takes 12 hours either way. The expected net saving is 0.25 × 80 − 12 = 8 hours. A certain saving of 10 hours wins on this measure.
 
 ## Watch out
 
-Expected value alone ignores ruin risk, utility, dependence and uncertain probability estimates.
+An average can hide an unacceptable loss. Check whether the downside is tolerable and how much the probability estimate can change before the decision flips.
 
 ## AI instruction
 
@@ -39,4 +39,4 @@ Expected value alone ignores ruin risk, utility, dependence and uncertain probab
 
 ## Further reading
 
-John von Neumann and Oskar Morgenstern, Theory of Games and Economic Behavior (1944).
+OpenStax, Introductory Statistics 2e, section 4.2, Mean or Expected Value and Standard Deviation.

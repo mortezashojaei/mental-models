@@ -35,4 +35,4 @@ Uncontrolled warm-up or run order can masquerade as interaction.
 
 ## Further reading
 
-Montgomery, Design and Analysis of Experiments (2019).
+Montgomery, [Design and Analysis of Experiments, 10th ed.](https://www.wiley.com/en-us/shop/general-introductory-industrial-engineering/design-and-analysis-of-experiments-10th-edition-p-9781119492443) (2019).

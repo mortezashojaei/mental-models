@@ -15,7 +15,8 @@ A[Adoption] --> B[Contributors]
 B --> C[Documentation quality]
 C --> A
 B --> D[Review backlog]
-D --> E[Slower contribution]
+D --> E[Longer review times]
+E -->|discourages participation| B
 ```
 
 ## Apply

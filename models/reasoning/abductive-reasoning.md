@@ -35,4 +35,4 @@ A plausible story can survive simply because nobody tested its rival.
 
 ## Further reading
 
-Peirce, Pragmatism as the Logic of Abduction (1903).
+Stanford Encyclopedia of Philosophy, [Charles Sanders Peirce](https://plato.stanford.edu/entries/peirce/), discussion of abduction.

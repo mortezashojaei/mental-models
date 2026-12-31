@@ -35,4 +35,4 @@ Missing cases may have unknown outcomes. Report bounds.
 
 ## Further reading
 
-Wald, A Method of Estimating Plane Vulnerability Based on Damage of Survivors (1943).
+Wald, [A Method of Estimating Plane Vulnerability Based on Damage of Survivors](https://jhanley.biostat.mcgill.ca/bios601/CandH-ch0102/WaldAircraft.pdf) (1943).

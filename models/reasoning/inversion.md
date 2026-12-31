@@ -37,4 +37,4 @@ Avoid confusing the absence of failure with guaranteed success.
 
 ## Further reading
 
-Carl Jacobi's inversion heuristic; see George Pólya, How to Solve It (1945).
+Farnam Street, [Inversion: The Power of Avoiding Stupidity](https://fs.blog/inversion/).

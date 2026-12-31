@@ -2,6 +2,19 @@
 
 85 short guides for people and AI agents. Pick a question, try a model and check what evidence would change your mind. Examples and numbers are illustrative.
 
+## Should we build a retry library?
+
+Three teams wrote retry code. One retries reads, another retries payments with idempotency keys, and the third retries uploads under a strict deadline. Each spends about two hours a month maintaining it.
+
+| | Prompt | Illustrative answer |
+| --- | --- | --- |
+| Before | What library could we extract? | Build a shared retry client with configurable backoff. |
+| After | Which behavior is safe to share? Estimate migration payback and give a reason to stop. | Share the delay calculation. Keep retry decisions with each team. A payment replay may duplicate a charge if the key changes. |
+
+[Unbundling](models/strategy/unbundling.md) isolates the shared behavior. [Switching costs](models/economics/switching-costs.md) put a limit on the investment. If migration takes 24 team-hours in total and the shared code saves half of the six hours each month, payback takes eight months before ongoing upkeep.
+
+**First test** — Run the three teams’ existing timing tests against one delay function. If each needs a different timing policy, keep the existing code.
+
 ## Start with a question
 
 | Question | Suggested sequence |
@@ -14,10 +27,6 @@
 | Are we measuring real adoption? | [Goodhart’s Law](models/innovation/goodharts-law.md) → [Survivorship Bias](models/cognitive-psychology/survivorship-bias.md) |
 
 **For agents** · Read [AGENTS.md](AGENTS.md) and use [index.json](index.json) to select files by their `when` and `description` fields.
-
-**Example request**
-
-> Review these repositories for a possible shared library. Find independent workarounds, check whether they need the same behavior and compare migration effort with recurring savings. Link the code and report evidence against extraction. If the case is weak, say why.
 
 ## Browse by topic
 
@@ -151,3 +160,7 @@
 ## Contributing
 
 Use [TEMPLATE.md](TEMPLATE.md) for a distinct mechanism. Add the same ID and path to the index and this page. Run `python3 scripts/check.py` to check the collection.
+
+## License
+
+[MIT](LICENSE) covers the original guides, diagrams, index and validation script. Referenced works remain under their respective terms.

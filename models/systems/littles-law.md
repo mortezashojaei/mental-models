@@ -35,4 +35,4 @@ A growing backlog or a percentile substituted for a mean distorts the estimate.
 
 ## Further reading
 
-Little, A Proof for the Queuing Formula L = λW (1961).
+Little, [A Proof for the Queuing Formula L = λW](https://fisherp.scripts.mit.edu/wordpress/wp-content/uploads/2015/11/ContentServer.pdf) (1961).

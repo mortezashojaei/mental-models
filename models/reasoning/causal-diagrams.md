@@ -13,6 +13,7 @@ category: reasoning
 flowchart TD
 A["Team experience"] --> B["Tracing adoption"]
 A["Team experience"] --> C["Faster resolution"]
+B -->|effect under study| C
 ```
 
 ## Apply

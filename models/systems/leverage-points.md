@@ -35,4 +35,4 @@ A powerful intervention may also amplify unintended effects.
 
 ## Further reading
 
-Meadows, Leverage Points: Places to Intervene in a System (1999).
+Meadows, [Leverage Points: Places to Intervene in a System](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/) (1999).
